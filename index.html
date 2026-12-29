@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050006">
+  <meta property="og:title" content="Una sorpresa para Monse">
+  <meta property="og:description" content="Un regalo interactivo hecho con amor para Monse.">
+  <title>Una sorpresa para Monse</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="experience" aria-label="Regalo interactivo para Monse">
+    <div id="entry">
+      <button id="openGift" type="button">Abrir sorpresa para Monse</button>
+    </div>
+
+    <div id="scene" aria-hidden="true"></div>
+
+    <button id="audioToggle" type="button" aria-label="Activar sonido" hidden>
+      <span aria-hidden="true">♪</span>
+    </button>
+
+    <div id="messageCard" role="dialog" aria-modal="false" aria-labelledby="messageText" hidden>
+      <button id="closeCard" type="button" aria-label="Cerrar tarjeta">×</button>
+      <p id="messageText">Para la niña más hermosa y que siempre me regaña, mi Monse.</p>
+    </div>
+
+    <div id="hint">Toca el corazón o el núcleo</div>
+  </main>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="./assets/musica.mp3" type="audio/mpeg">
+  </audio>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
